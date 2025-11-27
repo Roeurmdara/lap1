@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string-array name="category_options">
+    <item>Food</item>
+    <item>Transportation</item>
+    <item>Groceries</item>
+    <item>Utilities</item>
+    <item>Entertainment</item>
+    <item>Education</item>
+</string-array>
+</resources>

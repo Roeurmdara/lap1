@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1E88E5</color>        <!-- Blue -->
+    <color name="colorPrimaryDark">#1565C0</color>    <!-- Darker Blue -->
+    <color name="colorAccent">#FF5722</color>         <!-- Deep Orange -->
+    <color name="layerBackground">#F5F5F5</color>    <!-- Light Gray -->
+    <color name="mainBackground">#FAFAFA</color>     <!-- Off White -->
+    <color name="mainText">#212121</color>           <!-- Dark Gray -->
+    <color name="colorSurface">#FFFFFF</color>        <!-- White surface -->
+
+    <color name="colorOnPrimary">#FFFFFF</color>      <!-- Text on primary -->
+    <color name="colorOnSurface">#424242</color>      <!-- Text on surface -->
+</resources>

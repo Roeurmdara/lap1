@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">todo app</string>
+
+
+    <string name="title_expense_tracker">Mony</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_category">Category</string>
+    <string name="label_remark">Remark</string>
+
+    <string name="hint_amount">Amount</string>
+    <string name="hint_remark">Remark</string>
+
+    <string name="currency_usd">USD</string>
+    <string name="currency_khr">KHR</string>
+
+    <string name="button_add_expense">Add Expense</string>
+    <string name="content_description_add_category">Add new category</string>
+    <string name="content_description_logo">Application Logo</string>
+
+
+</resources>
